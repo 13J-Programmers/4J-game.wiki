@@ -1,1 +1,1 @@
-Copyright 2016 © 13J-Programmers
+Copyright 2016 &copy; 13J-Programmers

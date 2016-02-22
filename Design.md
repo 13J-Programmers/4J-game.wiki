@@ -4,7 +4,7 @@
 設計案
 
 - [クラス企画のアイデア](https://github.com/13J-Programmers/4J-class-project/blob/master/doc/ideas.md)
-- [ゲームの設計](https://github.com/13J-Programmers/4J-class-project/blob/master/doc/design.md)
+- [ゲームの設計](https://github.com/13J-Programmers/4J-game/wiki/GameDesign)
 
 ### Design
 
