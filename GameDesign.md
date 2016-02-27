@@ -59,8 +59,7 @@ routing
     - 継承して利用されることが前提
 - MonoBehavior
     - UnityのMonoBehaviorのパクリ
-    - awake()とstart()とupdate()を提供する（[Unity - MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)）
-    - awake() はスクリプトのロード時に実行される
+    - start()とupdate()を提供する（[Unity - MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)）
     - start() はゲーム開始時に実行される
     - update() はmainのrender()で実行される
     - 継承されることが前提

@@ -11,7 +11,6 @@ Installation
 ------------
 
     git clone https://github.com/13J-Programmers/4J-game
-    git submodule update
 
 
 Build
