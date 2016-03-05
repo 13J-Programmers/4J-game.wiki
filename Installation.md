@@ -25,8 +25,3 @@ installing all dependencies
 starting server (default is on [localhost:3000](http://localhost:3000))
 
     npm start
-
-build source code
-
-    npm run build
-    npm run build:watch  # To compile a file every time that you change it
