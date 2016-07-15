@@ -19,7 +19,6 @@
 - [Git](https://git-scm.com/)（バージョン管理ツール）
 - [Node.js](https://nodejs.org/en/)（ネットワークアプリケーションを構築するためのプラットフォーム）
 - ゲーム側で使うNode.jsパッケージ
-    - [Babel](https://babeljs.io/)（ES6 => ES5 への変換）
     - [Mocha](https://mochajs.org/) (test framework)
 - サーバ側で使うNode.jsパッケージ
     - [Express](http://expressjs.com/) (web framework)

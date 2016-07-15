@@ -3,7 +3,7 @@ Requirement
 ------------
 
 - Git
-- Node.js >= v5.0.0
+- Node.js >= v6.0.0
 - npm >= v3.0.0
 
 
@@ -16,7 +16,7 @@ Installation
 Build
 -----
 
-performed an operation check on Node.js v5.6.0 and npm v3.7.0
+performed an operation check on Node.js v6.2.0 and npm v3.7.0
 
 installing all dependencies
 

@@ -6,12 +6,18 @@
 
 routing
 
-- / -> /index
-- /index
-- /game/title
-- /game/main
-- /game/result
+- /
+    - welcome page
+- /single-play/tutorial
+- /single-play/play
+- /multi-play
+    - room for searching for opponent
+- /multi-play/tutorial
+- /multi-play/play
 - /game/score-ranking
+    - use db
+- /game/current-battle
+    - show multi-play game now playing
 
 ゲーム側
 -------
@@ -70,9 +76,11 @@ routing
 - GameManager
     - スコアや制限時間の管理
     - ゲームオーバーの判定
+    - とりあえず、main.jsで処理を行っている
 - FieldGenerator
     - ステージの自動作成
     - フィールドに出現するオブジェクトを表現するクラスを作成する予定
+    - とりあえず、main.jsで処理を行っている
 - Player
     - プレイヤーが操作するオブジェクト
     - 主にレンダリングの処理を記述
