@@ -8,16 +8,16 @@ routing
 
 - /
     - welcome page
-- /single-play/tutorial
-- /single-play/play
-- /multi-play
+- /single-player/tutorial
+- /single-player/play
+- /double-player
     - room for searching for opponent
-- /multi-play/tutorial
-- /multi-play/play
+- /double-player/tutorial
+- /double-player/play
 - /game/score-ranking
     - use db
 - /game/current-battle
-    - show multi-play game now playing
+    - show double-play game now playing
 
 ゲーム側
 -------
