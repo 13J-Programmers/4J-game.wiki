@@ -104,7 +104,7 @@ class fig
                   V            extends          +> THREE.WebGLRenderer        |move-camera
             game.MonoBehavior <---------------- +> game.Player ---------------+
                               <---------------- +> game.FieldGenerator -------> game.Door
-                                                        |              generate
+                                                        ∧              generate
                                                         |
                         extends                         |manipulate
             Controller <------- KeyController ----------+
