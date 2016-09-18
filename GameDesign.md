@@ -78,13 +78,10 @@ routing
     - ゲームオーバーの判定
     - とりあえず、main.jsで処理を行っている
 - FieldGenerator
-    - ステージの自動作成
-    - フィールドに出現するオブジェクトを表現するクラスを作成する予定
-    - とりあえず、main.jsで処理を行っている
+    - ステージの生成
 - Player
     - プレイヤーが操作するオブジェクト
-    - 主にレンダリングの処理を記述
-    - 操作は Controllerクラスを継承したクラスによって行われる（Strategyパターン）
+    - 実際はカメラを前後に動かしている
 - Controller
     - Playerを操作する方法（API）を定義した抽象クラス
     - デフォルトでエラーを投げるメソッドを定義して、必ずオーバーライドされるようにする
@@ -104,10 +101,14 @@ class fig
     ------> game.Game ----> game.GameScene -----+
                   |                             +> THREE.Scene
       start,update|                             +> THREE.PerspectiveCamera <--+
-                  V             extends         +> THREE.WebGLRenderer        |move-camera
+                  V            extends          +> THREE.WebGLRenderer        |move-camera
             game.MonoBehavior <---------------- +> game.Player ---------------+
                               <---------------- +> game.FieldGenerator -------> game.Door
-                                                                       generate
+                                                        |              generate
+                                                        |
+                        extends                         |manipulate
+            Controller <------- KeyController ----------+
+                       <------- LeapController
 
 -+|<∨∧>Δ
 ~~~
