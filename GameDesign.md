@@ -96,38 +96,18 @@ routing
 ~~~
 class fig
 
-    game/title             
-        |                  
-        |                  
-        |                  
-        |                  
-        ∨        game-start
-    game/main -------------------> Game <>---------------+ awake()  
-        |                          ∧  |                  | start()  
-        |                game-over |  | use              | update()
-        |                          |  ∨                  ∨          
-        |                          |  GameScene     MonoBehavior    
-        |                          |                     Δ          
-        |                          |                     | extends  
-        |                          |     +---------------+          
-        |                          |     |               |          
-        |                       GameManager              |          
-        |                            |                   |          
-        |                            | manage            |          
-        |                 +----------+----------------+  |          
-        |                 |                           |  |          
-        |                 |   +--------------+--------|--+---------------+
-        |                 |   |              |        |  |               |
-        |                 ∨   |   create     |        ∨  |     has       |
-        |            FieldGenerator --> gameObjects  Player <>-----> Controller
-        |                                                                Δ
-        |                                                                | extends
-        |                                                          +-----+-----+
-        |                                                          |           |
-        |                                                  KeyController   LeapController
-        |                                
-        ∨                                
-    game/result                          
+            EventEmitter
+                  ∧
+                  |extends
+                  |
+    game-start    |   render               has
+    ------> game.Game ----> game.GameScene -----+
+                  |                             +> THREE.Scene
+      start,update|                             +> THREE.PerspectiveCamera <--+
+                  V             extends         +> THREE.WebGLRenderer        |move-camera
+            game.MonoBehavior <---------------- +> game.Player ---------------+
+                              <---------------- +> game.FieldGenerator -------> game.Door
+                                                                       generate
 
 -+|<∨∧>Δ
 ~~~
